@@ -1,0 +1,207 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+
+.App-header {
+  background-color: #f19e9e;
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(20px + 2vmin);
+  color: rgb(59, 5, 5);
+}
+
+/*Navigation bar*/
+
+.navbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 50px;
+  width: 90%;
+}
+
+.logo{
+  color: #a64d65;
+  font-size: 28px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.nav-links{
+  display: flex;
+  gap: 50px;
+}
+
+.nav-links a{
+  text-decoration: none;
+  color: #633b47;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.nav-links a:hover{
+  color: #c45d7b;
+}
+
+/*Hero section*/
+
+.hero-content{
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align:center;
+  padding: 30px;
+
+}
+
+.hero-content h1 {
+  font-size:65px;
+  color:#a64d65;
+  margin-bottom:15px;
+}
+
+.hero-content h3 {
+  font-size:28px;
+  color:#633b47;
+  margin-bottom:20px;
+}
+
+.hero-content p{
+  max-width:550px;
+  color:#75545e;
+  font-size:17px;
+  line-height: 1.7;
+  margin-bottom:30px;
+}
+
+/*Shop button*/
+
+.users-button{
+  background-color: rgb(187, 65, 116);
+  color: white;
+  border: none;
+  padding: 14px 35px;
+  font-size: 17px;
+  cursor: pointer;
+  border-radius: 30px;
+  transition: background-color 0.3s;
+
+}
+
+.users-button:hover {
+    background-color: #913e58;
+    transform: translateY(-3px);
+    cursor: pointer;
+}
+
+
+.App-link {
+  color: #61dafb;
+}
+
+/* Text fields */
+
+.auth-card .MuiTextField-root {
+  margin-top: 12px;
+  margin-bottom: 8px;
+}
+
+.auth-card .MuiOutlinedInput-root {
+  border-radius: 10px;
+}
+
+.auth-card .MuiOutlinedInput-root:hover fieldset {
+  border-color: #c56d83;
+}
+
+.auth-card .MuiOutlinedInput-root.Mui-focused fieldset {
+  border-color: #b65370;
+}
+
+.auth-card .MuiInputLabel-root.MuiOutlinedInput-root.Mui-focused {
+  color: #b65370;
+}
+
+/* Main button */
+
+.auth-button {
+  margin-top: 25px !important;
+  padding: 13px !important;
+  border-radius: 10px !important;
+  background-color: #b65370 !important;
+  color: white !important;
+  font-size: 16px !important;
+  font-weight: bold !important;
+  text-transform: none !important;
+  transition: 0.3s !important;
+
+}
+
+.auth-button:hover {
+  background-color: #913e58 !important;
+  transform: translateY(-2px);
+}
+
+/* Forgot password link */
+
+.forgot-link{
+  text-align: right;
+  margin-top: 12px;
+}
+
+.forgot-link a {
+  color: #b65370;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.forgot-link a:hover {
+  text-decoration: underline;
+}
+
+/* Bottom navigation text*/ 
+
+.auth-footer {
+  text-align: center;
+  color: #777;
+  margin-top: 25px !important;
+  font-size: 14px !important;
+}
+
+.auth-footer a {
+  color: #b65370;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.auth-footer a:hover {
+  text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
